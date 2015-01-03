@@ -1,6 +1,3 @@
-00meta Function Template j
-==========================
-
 Short description here.
 
 [English page](00metaFunctionTemplate)
